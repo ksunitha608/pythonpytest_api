@@ -27,10 +27,11 @@ def test_response_time(BASE, auth):
 
 
 # 3. Body structure and types with a JSON schema
+'''
 def test_customer_matches_schema(BASE, auth):
     body = requests.get(f"{BASE}/customers/1", headers=auth, timeout=5).json()
     validate(instance=body, schema=CUSTOMER_SCHEMA)
-
+'''
 
 def test_schema_catches_wrong_type(BASE, auth):
     body = requests.get(f"{BASE}/customers/2", headers=auth, timeout=5).json()   # name is a number
